@@ -8,18 +8,21 @@ A multi-role Warehouse Inventory Management System built with **Python** and **D
 - View total, pending, and completed deliveries
 - Submit new deliveries with reference numbers and notes
 - Track recent delivery statuses (`Pending`, `Approved`, `Rejected`)
+- Create/update profile
 
 ### Staff Panel
 - Monitor total products, low-stock items, out-of-stock items, and daily transactions
 - Manage products, categories, and suppliers
 - Process `Stock In`, `Stock Out`, and `Adjustment` workflows
 - View pending approvals and stock transaction history
+- Create/update profile
 
 ### Admin Panel
 - Oversee system-wide stats (total users, products, low-stock alerts, pending approvals)
 - Manage users, products, categories, and suppliers
 - Approve or reject stock transactions
 - Monitor recent system activity logs and generate reports
+- Create/update profile
 
 ## Tech Stack
 - **Backend:** Python, Django
