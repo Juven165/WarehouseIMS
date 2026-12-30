@@ -556,3 +556,4 @@ def recent_activity(request):
         'total_count': users.count(),
     }
     return render(request, 'admin/recent_activity.html', context)
+
