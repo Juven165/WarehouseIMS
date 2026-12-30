@@ -56,9 +56,11 @@ Class of 2025
 # 1. Clone the repository
 git clone https://github.com/Juven165/WarehouseIMS.git
 cd WarehouseIMS
+
 # 2. Create and activate a virtual environment
 python -m venv venv
 venv\Scripts\activate  # On Windows
+source venv/bin/activate # macOS/Linux
 
 # 3. Install dependencies
 pip install -r requirements.txt
