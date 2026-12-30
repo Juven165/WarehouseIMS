@@ -54,9 +54,8 @@ Class of 2025
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/Juven165/](https://github.com/Juven165/)<your-repo-name>.git
-cd <your-repo-name>
-
+git clone https://github.com/Juven165/WarehouseIMS.git
+cd WarehouseIMS
 # 2. Create and activate a virtual environment
 python -m venv venv
 venv\Scripts\activate  # On Windows
