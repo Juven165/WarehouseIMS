@@ -1,0 +1,68 @@
+# Warehouse IMS (Inventory Management System)
+
+A multi-role Warehouse Inventory Management System built with **Python** and **Django**. Designed to streamline warehouse operations by separating workflows across **Supplier**, **Staff**, and **Admin** panels.
+
+## Features
+
+### Supplier Panel
+- View total, pending, and completed deliveries
+- Submit new deliveries with reference numbers and notes
+- Track recent delivery statuses (`Pending`, `Approved`, `Rejected`)
+
+### Staff Panel
+- Monitor total products, low-stock items, out-of-stock items, and daily transactions
+- Manage products, categories, and suppliers
+- Process `Stock In`, `Stock Out`, and `Adjustment` workflows
+- View pending approvals and stock transaction history
+
+### Admin Panel
+- Oversee system-wide stats (total users, products, low-stock alerts, pending approvals)
+- Manage users, products, categories, and suppliers
+- Approve or reject stock transactions
+- Monitor recent system activity logs and generate reports
+
+## Tech Stack
+- **Backend:** Python, Django
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap 5
+- **Database:** SQLite (local development) / PostgreSQL-ready
+
+## 📸 Screenshots
+## Supplier
+![Homepage](screenshot/supplier.png)
+
+## Staff
+![Homepage](screenshot/staff.png)
+![Homepage](screenshot/staff2.png)
+
+## Admin
+![Homepage](screenshot/admin.png)
+
+## 👨‍💻 Developed By
+
+**Juven T. Pinoy**
+
+Bachelor of Science in Information Technology
+
+Carlos Hilado Memorial State University
+
+Class of 2025
+
+## Setup & Installation
+
+```bash
+# 1. Clone the repository
+git clone [https://github.com/Juven165/](https://github.com/Juven165/)<your-repo-name>.git
+cd <your-repo-name>
+
+# 2. Create and activate a virtual environment
+python -m venv venv
+venv\Scripts\activate  # On Windows
+
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Run migrations
+python manage.py migrate
+
+# 5. Start the development server
+python manage.py runserver
