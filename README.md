@@ -30,14 +30,14 @@ A multi-role Warehouse Inventory Management System built with **Python** and **D
 - **Database:** SQLite (local development) / PostgreSQL-ready
 
 ## 📸 Screenshots
-## Supplier
+### Supplier
 ![Homepage](screenshots/supplier.png)
 
-## Staff
+### Staff
 ![Homepage](screenshots/staff.png)
 ![Homepage](screenshots/staff2.png)
 
-## Admin
+### Admin
 ![Homepage](screenshots/admin.png)
 
 ## 👨‍💻 Developed By
