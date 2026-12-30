@@ -31,11 +31,11 @@ A multi-role Warehouse Inventory Management System built with **Python** and **D
 ![Homepage](sceenshots/supplier.png)
 
 ## Staff
-![Homepage](sceenshots/staff.png)
-![Homepage](sceenshots/staff2.png)
+![Homepage](screenshots/staff.png)
+![Homepage](screenshots/staff2.png)
 
 ## Admin
-![Homepage](sceenshots/admin.png)
+![Homepage](screenshots/admin.png)
 
 ## 👨‍💻 Developed By
 
