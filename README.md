@@ -28,7 +28,7 @@ A multi-role Warehouse Inventory Management System built with **Python** and **D
 
 ## 📸 Screenshots
 ## Supplier
-![Homepage](sceenshots/supplier.png)
+![Homepage](screenshots/supplier.png)
 
 ## Staff
 ![Homepage](screenshots/staff.png)
